@@ -45,7 +45,14 @@ export function TransactionDrawer({ open, onOpenChange, editing }: Props) {
   const [note, setNote] = useState("");
   const [catOpen, setCatOpen] = useState(false);
   const [submitting, setSubmitting] = useState(false);
-  const [errors, setErrors] = useState<Record<string, string>>({});
+  type FieldErrors = {
+  amount?: string;
+  category?: string;
+  date?: string;
+  description?: string;
+};
+
+  const [errors, setErrors] = useState<FieldErrors>({});
 
   useEffect(() => {
     if (!open) return;
@@ -68,7 +75,7 @@ export function TransactionDrawer({ open, onOpenChange, editing }: Props) {
   }, [open, editing]);
 
   const validate = () => {
-    const next: Record<string, string> = {};
+    const next: FieldErrors = {};
     const value = Number(amount);
     if (!amount.trim()) next.amount = "Enter an amount.";
     else if (Number.isNaN(value) || value <= 0) next.amount = "Amount must be greater than 0.";
