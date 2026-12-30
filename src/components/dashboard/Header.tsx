@@ -23,7 +23,7 @@ export function Header({ onAdd }: { onAdd: () => void }) {
           <span className="flex size-8 items-center justify-center rounded-md bg-primary text-primary-foreground">
             <Wallet className="size-4" aria-hidden />
           </span>
-          <span className="text-[15px] font-semibold tracking-tight">Ledger</span>
+          <span className="text-[15px] font-semibold tracking-tight">Obsidian Finance</span>
         </div>
 
         <div className="ml-auto flex items-center gap-2">

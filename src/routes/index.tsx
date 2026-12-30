@@ -10,7 +10,7 @@ import { TransactionList } from "@/components/dashboard/TransactionList";
 import { TransactionsProvider } from "@/context/TransactionsContext";
 import type { Transaction } from "@/lib/types";
 
-const title = "Ledger — Minimal Expense Tracker";
+const title = "Obsidian Finance — Expense Tracker";
 const description =
   "Track income and expenses in a fast, monochrome personal finance dashboard with live totals, category insights and period filters.";
 
