@@ -75,15 +75,20 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Ledger — Minimal Expense Tracker" },
-      {
-        name: "description",
-        content: "A minimal monochrome dashboard for tracking income and expenses.",
-      },
+      { title: "Obsidian Finance" },
+      { name: "description", content: "A personal finance dashboard with sample transactions, category breakdowns and filtering." },
+      { property: "og:title", content: "Obsidian Finance" },
+      { property: "og:description", content: "A personal finance dashboard with sample transactions, category breakdowns and filtering." },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://obsidian-finance-tracker.vercel.app/social-preview.png" },
+      { property: "og:image:alt", content: "Obsidian Finance project cover by Aman Rahangdale" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Obsidian Finance" },
+      { name: "twitter:description", content: "A personal finance dashboard with sample transactions, category breakdowns and filtering." },
+      { name: "twitter:image", content: "https://obsidian-finance-tracker.vercel.app/social-preview.png" },
     ],
     links: [
+      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       {
         rel: "stylesheet",
         href: appCss,
@@ -94,7 +99,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
     ],
   }),
 
