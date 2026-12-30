@@ -1,4 +1,4 @@
-import { Moon, Plus, Sun, Wallet } from "lucide-react";
+import { Moon, Plus, Sun } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import {
@@ -20,9 +20,7 @@ export function Header({ onAdd }: { onAdd: () => void }) {
     <header className="sticky top-0 z-30 border-b border-border bg-background/85 backdrop-blur">
       <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3 px-4 py-3 sm:px-6">
         <div className="flex items-center gap-2">
-          <span className="flex size-8 items-center justify-center rounded-md bg-primary text-primary-foreground">
-            <Wallet className="size-4" aria-hidden />
-          </span>
+          <img src="/brand.png" width={32} height={32} alt="" className="shrink-0 rounded-md" />
           <span className="text-[15px] font-semibold tracking-tight">Obsidian Finance</span>
         </div>
 
